@@ -5,7 +5,7 @@ app = Flask(__name__)
 # Change your contact details here. They update everywhere on the website,
 # including the Call and WhatsApp buttons. Use your 10-digit number.
 EMAIL = "rajithamittapalli23@gmail.com"
-PHONE = "999999999"
+PHONE = "8309806686"
 
 
 @app.route("/")
