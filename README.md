@@ -1,8 +1,8 @@
-# PehlaPage
+# Navrupa
 
-The PehlaPage website, made with Python (Flask).
+The Navrupa website, made with Python (Flask).
 
-To change the phone number or email, edit the two lines near the top of `app.py`.
+To change the phone number or email, edit the two lines near the top of `app.py`. Use a 10-digit phone number so the Call and WhatsApp buttons work.
 
 ## Try it on your computer
 

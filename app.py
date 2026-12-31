@@ -2,7 +2,8 @@ from flask import Flask, render_template
 
 app = Flask(__name__)
 
-# Change your contact details here. They update everywhere on the website.
+# Change your contact details here. They update everywhere on the website,
+# including the Call and WhatsApp buttons. Use your 10-digit number.
 EMAIL = "rajithamittapalli23@gmail.com"
 PHONE = "999999999"
 
