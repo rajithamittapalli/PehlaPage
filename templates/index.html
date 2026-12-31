@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>PehlaPage</title>
+<meta name="description" content="Simple, good-looking websites for small businesses in India.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b3d2e;--soft:#3d6154;--y:#ffc21a;--p:#d41c62;--g:#0e7a55;--mint:#e3f4eb;--w:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color-scheme:light;background:var(--w);color:var(--ink);font:17px/1.55 "Anek Latin","Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}ol,ul{list-style:none}
+h1,h2,.logo{font-stretch:118%;font-weight:800;line-height:1.05;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,62px)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px;line-height:1.2;font-weight:700}
+img{max-width:100%;display:block}a{color:inherit}
+.band{padding:clamp(52px,7vw,96px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
+.lead{font-size:clamp(17px,1.5vw,20px);max-width:58ch;margin-top:14px}
+.note{font-size:14px;color:var(--soft);margin-top:22px;max-width:80ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:4px 24px;border:0;border-radius:10px;background:var(--p);color:#fff;font-family:inherit;font-size:17px;font-weight:700;line-height:1.2;text-decoration:none;cursor:pointer;box-shadow:0 5px 0 #930f42}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #930f42}
+.btn.alt{background:#fff;color:var(--ink);box-shadow:0 5px 0 #c99200}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:var(--y);padding:0 max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:26px;min-height:66px}
+.logo{font-size:25px;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
+nav{display:flex;gap:4px}nav a{padding:12px;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+header .btn{min-height:44px;font-size:16px;padding:4px 18px}
+.hero{background:var(--y);padding:0 max(5vw,16px);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:16px}
+.hero .txt{padding:36px 0 56px}.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+#stage{position:relative;aspect-ratio:1;max-height:76vh;width:100%;cursor:grab;touch-action:pan-y}
+#stage:active{cursor:grabbing}#stage>*{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.hint{font-size:14px;text-align:center;margin:0 0 18px;position:relative}
+.flow{background:var(--ink);color:#fff}
+.flow ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:36px}
+.flow li{position:relative}.flow li img{width:min(170px,80%);margin-bottom:12px}
+.flow li:not(:last-child)::after{content:"";position:absolute;top:70px;right:-6px;width:20px;height:20px;border:solid var(--y);border-width:5px 5px 0 0;transform:rotate(45deg)}
+.flow h3,.stat b{margin-bottom:5px}.flow p{color:#cfe6dc}.flow .lead{color:#cfe6dc}
+.stat{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;margin-top:44px;padding-top:32px;border-top:1px solid #2c6250}
+.dots{display:grid;grid-template-columns:repeat(25,1fr);gap:5px;width:min(420px,42vw)}.dots i{aspect-ratio:1;border-radius:50%;background:#2c6250}.dots i.on{background:var(--y)}
+.stat b{font-size:24px;line-height:1.2;display:block}.stat a{color:#cfe6dc;font-size:14px}
+.niche{background:var(--mint)}
+.town{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:20px}
+.town button{border:0;background:none;padding:0 0 12px;font:inherit;color:inherit;cursor:pointer;display:grid;border-radius:12px;text-align:center}
+.town .pic{height:clamp(270px,31vw,400px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.town img{height:120%;max-width:none;width:auto;transition:transform .2s}
+.town button:hover img{transform:translateY(-4px)}
+.town b{line-height:1.2;font-size:17px}.town span{font-size:15px;color:var(--soft)}
+.town button[aria-pressed=true]{background:#fff}.town button[aria-pressed=true] span{color:var(--p);font-weight:700}
+#why{background:#fff;border-radius:16px;padding:clamp(20px,3vw,34px);margin-top:12px;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(20px,4vw,56px)}
+#why p{margin-top:8px}.sc{margin-bottom:16px}.sc div{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.sc ol{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:8px}
+.cube{height:22px;background:#dbe7e1;position:relative;margin:7px 7px 0 0}
+.cube.on{background:var(--g)}.cube::before,.cube::after{content:"";position:absolute}
+.cube::before{left:0;right:0;bottom:100%;height:7px;background:#edf3f0;transform:skewX(-45deg);transform-origin:0 100%}
+.cube::after{left:100%;top:0;bottom:0;width:7px;background:#c3d4cb;transform:skewY(-45deg);transform-origin:0 0}
+.cube.on::before{background:#53b48f}.cube.on::after{background:#085a3e}
+.demos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:40px;perspective:1600px}
+.ph{width:min(260px,100%);margin:0 auto 24px;border:9px solid #10251e;border-radius:32px;overflow:hidden;background:#fff;transform:rotateY(-17deg) rotateX(5deg);box-shadow:2px 1px 0 #2d463d,4px 2px 0 #2d463d,6px 3px 0 #2d463d,8px 4px 0 #2d463d,10px 5px 0 #2d463d,34px 34px 40px #0b3d2e40;transition:transform .35s;font-size:13px;line-height:1.35}
+.demos li:hover .ph{transform:none}
+.ph .top{padding:26px 16px 18px;color:#fff;min-height:200px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.ph .top strong{font-size:23px;line-height:1.08;font-stretch:110%;position:relative}.ph .top span{position:relative;margin-top:6px}
+.ph svg{position:absolute;right:-6px;top:0;width:112px;height:92px}
+.ph ul{padding:8px 16px}.ph li{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #e4ece8}
+.ph em{display:block;margin:8px 16px 18px;padding:11px;border-radius:8px;color:#fff;text-align:center;font-style:normal;font-weight:700}
+.demos figcaption,.demos .cap{text-align:center}
+.money{background:var(--y)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px;background:#fff;border-radius:16px;overflow:hidden}
+.plans li{padding:clamp(22px,2.8vw,36px)}.plans>li+li{border-left:1px solid #e0e8e4}
+.plans .pr{font-size:clamp(34px,3.6vw,46px);font-weight:800;font-stretch:112%;line-height:1.1;margin:8px 0 10px}
+.plans .best{background:var(--ink);color:#fff}.plans ul{margin-top:14px}.plans ul li{padding:7px 0 7px 26px;position:relative;border:0!important}
+.plans ul li::before{content:"";position:absolute;left:3px;top:12px;width:12px;height:6px;border:solid var(--p);border-width:0 0 3px 3px;transform:rotate(-45deg)}.plans .best ul li::before{border-color:var(--y)}
+.rng{margin-top:52px}.rng h3{font-size:24px}
+.row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px;align-items:center;margin-top:22px}
+.row div:first-child{font-weight:600;line-height:1.25}.track{height:58px;position:relative;border-bottom:2px solid #a87a00}
+.bar{position:absolute;bottom:0;height:30px;background:#7d8f60;margin:0}.bar::before{height:7px;background:#a5b487}.bar::after{background:#5f7045}
+.bar.us{background:var(--p)}.bar.us::before{background:#f0679a}.bar.us::after{background:#930f42}
+.track span{position:absolute;bottom:40px;font-weight:700;white-space:nowrap;font-size:16px;line-height:1.1}
+.money .note{color:var(--ink)}
+.gantt{margin-top:32px}.gantt .g{display:grid;grid-template-columns:210px minmax(0,1fr);gap:18px;align-items:center;padding:9px 0}
+.gantt .g>div:first-child{font-weight:700;line-height:1.25}.gantt small{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:end;background:repeating-linear-gradient(90deg,#e3ece7 0 1px,transparent 1px calc(100%/7));min-height:56px}
+.days .cube{height:32px;margin:0 9px 8px 2px}.hd .days{min-height:0;background:none;font-size:14px;color:var(--soft)}
+.faq{background:var(--mint)}.faq .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(20px,5vw,72px)}
+details{border-bottom:1px solid #b5d3c5}summary{padding:16px 0;font-weight:700;font-size:19px;cursor:pointer;line-height:1.3}details p{padding:0 0 18px;max-width:64ch}
+.talk{background:var(--ink);color:#fff}.talk .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,6vw,88px)}
+.talk dl{margin-top:28px}.talk dt{color:#a9cfbf;font-size:15px;margin-top:16px}.talk dd{font-size:clamp(18px,1.9vw,22px);font-weight:700;overflow-wrap:anywhere}
+.talk :focus-visible{outline-color:var(--y)}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:5px;font-weight:600;font-size:16px}.wide{grid-column:1/-1}
+input,select,textarea{font-family:inherit;font-size:16px;line-height:1.4;min-height:48px;padding:10px 12px;border:1.5px solid #7d9a8e;border-radius:8px;background:#fff;color:var(--ink);width:100%}textarea{min-height:96px;resize:vertical}
+#msg:empty{display:none}#msg pre{white-space:pre-wrap;font:inherit;background:var(--mint);padding:14px;border-radius:8px;margin:8px 0 12px;overflow-wrap:anywhere}
+footer{background:var(--ink);color:#cfe6dc;padding:0 max(5vw,16px) 36px}footer .in{border-top:1px solid #2c6250;padding-top:26px;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px}footer .in>:first-child{margin-right:auto;color:#fff;font-weight:700}
+@media(max-width:900px){nav{display:none}.hero .in,.faq .in,.talk .in,#why{grid-template-columns:minmax(0,1fr)}.hero .txt{padding:28px 0 0}#stage{max-height:none;max-width:560px;margin:auto}.plans{grid-template-columns:minmax(0,1fr)}.plans>li+li{border:0;border-top:1px solid #e0e8e4}
+.flow ol{grid-template-columns:repeat(2,minmax(0,1fr))}.flow li:nth-child(2)::after{display:none}}
+@media(max-width:640px){.town{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px}.town .pic{height:250px}.town b{font-size:15px}
+.demos{grid-template-columns:minmax(0,1fr);gap:44px}.row,.gantt .g{grid-template-columns:minmax(0,1fr);gap:6px}.gantt .hd>div:first-child{display:none}.stat{grid-template-columns:minmax(0,1fr)}.dots{width:100%}.flow li::after{display:none}form{grid-template-columns:minmax(0,1fr)}.track span{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body>
+<header><div class="in"><a class="logo" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 14h26v16H4z" fill="#0b3d2e"/><path d="M11 19h12v11H11z" fill="#fff"/><path d="M3 5h7v9a3.5 3.5 0 0 1-7 0zM17 5h7v9a3.5 3.5 0 0 1-7 0z" fill="#d41c62"/><path d="M10 5h7v9a3.5 3.5 0 0 1-7 0zM24 5h7v9a3.5 3.5 0 0 1-7 0z" fill="#fff"/></svg>PehlaPage</a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#niche">Niche graph</a><a href="#designs">Designs</a><a href="#prices">Prices</a></nav><a class="btn" href="#contact">Contact us</a></div></header>
+<main id="top">
+<section class="hero"><div class="in"><div class="txt"><h1>Open your shop on the internet</h1>
+<p class="lead">PehlaPage makes simple, good-looking websites for small businesses in India. Customers find you, see your prices and photos, and call you. You don't need to know anything about computers.</p>
+<div class="acts"><a class="btn" href="#contact">Get my website</a><a class="btn alt" href="#prices">See prices</a></div></div>
+<div><div id="stage"><img id="poster" src="{{ url_for('static',filename='poster.webp') }}" alt="A 3D shop with a pink and white awning. Its shutter is open and a website is shining inside."></div><p class="hint" id="hint">Drag the shop to turn it</p></div></div></section>
+
+<section class="band flow" id="how"><div class="in"><h2>How a website brings you customers</h2>
+<ol><li><img src="{{ url_for('static',filename='s_search.webp') }}" alt=""><h3>They search</h3><p>Someone nearby looks for what you sell on their phone.</p></li>
+<li><img src="{{ url_for('static',filename='s_page.webp') }}" alt=""><h3>They see your page</h3><p>Photos, prices, timings and address, all in one place.</p></li>
+<li><img src="{{ url_for('static',filename='s_chat.webp') }}" alt=""><h3>They message you</h3><p>One tap opens a call or a WhatsApp chat with you.</p></li>
+<li><img src="{{ url_for('static',filename='s_visit.webp') }}" alt=""><h3>They buy</h3><p>They come already knowing what you offer and what it costs.</p></li></ol>
+<div class="stat"><div class="dots" id="dots" role="img" aria-label="17 dots out of 100 are filled"></div><div><b>Only 17 in 100 small businesses in India run mainly through their own website</b><p>21 in 100 work mostly on social media, and 36 in 100 from a physical shop or office.</p><a href="https://smestreet.in/technology/godaddy-global-entrepreneurship-survey-finds-shift-to-online-sales-among-indian-smes-9470565">Source: GoDaddy survey, 2025</a></div></div></div></section>
+
+<section class="band niche" id="niche"><div class="in"><h2>Niche graph: who gains most from a website?</h2>
+<p class="lead">Each floor is one point out of 10. The taller the building, the more a simple website helps. Tap a building to see why.</p>
+<div class="town" id="town"></div><div id="why" aria-live="polite"></div>
+<p class="note">These scores are PehlaPage's own estimates, not survey results.</p></div></section>
+
+<section class="band" id="designs"><div class="in"><h2>Designs made for your kind of work</h2><p class="lead">A clinic and a salon shouldn't look the same. Here are three sample designs.</p>
+<ul class="demos" id="demos"></ul><p class="note" style="margin-inline:auto;text-align:center">Sample designs with made-up business names and prices, not client work.</p></div></section>
+
+<section class="band money" id="prices"><div class="in"><h2>Clear prices, paid once</h2>
+<ul class="plans"><li><h3>One page</h3><div class="pr">₹7,999</div><p>For a new business that needs to be found.</p><ul><li>1 page with everything on it</li><li>Call and WhatsApp buttons</li><li>Map and timings</li></ul></li>
+<li class="best"><h3>Full website</h3><div class="pr">₹14,999</div><p>For a business with several services to show.</p><ul><li>Up to 5 pages</li><li>Photo gallery and price list</li><li>Enquiry form</li><li>Basic Google search setup</li></ul></li>
+<li><h3>Website with booking</h3><div class="pr">₹24,999</div><p>For clinics, salons and classes.</p><ul><li>Up to 8 pages</li><li>Appointment requests</li><li>Everything in Full website</li></ul></li></ul>
+<div class="rng"><h3>How that compares with the market</h3><div id="rng"></div>
+<p class="note">Market prices: <a href="https://www.hostinger.com/in/tutorials/website-cost">Hostinger India price guide, February 2026</a>, without GST. What you get differs from one provider to another. Your web address (domain) and hosting are separate yearly costs.</p></div></div></section>
+
+<section class="band"><div class="in"><h2>Ready in about 7 days</h2><p class="lead">The days start once you've sent your photos and details.</p><div class="gantt" id="gantt"></div></div></section>
+
+<section class="band faq"><div class="in"><h2>Questions people ask first</h2><div>
+<details open><summary>What do I need to give you?</summary><p>Your business name, phone number, address, timings, a list of what you sell with prices, and a few clear photos from your phone.</p></details>
+<details><summary>Do I need a computer?</summary><p>No. You can send everything and check your website on your phone.</p></details>
+<details><summary>What will I pay every year?</summary><p>Your web address and hosting are renewed yearly. The cost depends on the name and the provider you choose, so ask for the current price before you decide.</p></details>
+<details><summary>I run a kirana shop. Do I need a website?</summary><p>Maybe not yet. A free Google Business Profile is a good first step. A website helps more once you take orders or deliver.</p></details></div></div></section>
+
+<section class="band talk" id="contact"><div class="in"><div><h2>Tell us about your business</h2><p class="lead">Fill in the form and it writes the email for you. You can also call or email directly.</p>
+<dl><dt>Email</dt><dd><a href="mailto:{{ email }}">{{ email }}</a></dd><dt>Phone</dt><dd><a href="tel:{{ phone }}">{{ phone }}</a></dd></dl></div>
+<form id="f"><label>Your name<input id="fn" autocomplete="name" required></label><label>Phone number<input id="fp" type="tel" autocomplete="tel" required></label>
+<label>Type of business<select id="fb"></select></label><label>Plan<select id="fl"><option>Not sure yet</option><option>One page, ₹7,999</option><option>Full website, ₹14,999</option><option>Website with booking, ₹24,999</option></select></label>
+<label class="wide">What should your website do?<textarea id="fm"></textarea></label><button class="btn wide">Write my email</button><div id="msg" class="wide" role="status"></div></form></div></section></main>
+<footer><div class="in"><span>PehlaPage</span><span>Created by rajithamittapalli</span><span>{{ email }}</span><span>{{ phone }}</span></div></footer>
+<script>{
+const $=i=>document.getElementById(i),cubes=(n,t)=>Array.from({length:t},(_,i)=>`<li class="cube${i<n?' on':''}"></li>`).join('');
+$('dots').innerHTML=Array.from({length:100},(_,i)=>`<i${i<17?' class="on"':''}></i>`).join('');
+const N=[
+['clinic','Clinics',5,4,'Patients want to check timings, doctors and location before they leave home.','Doctors, timings, map, appointment button'],
+['coaching','Coaching',5,4,'Parents compare several classes first. Results, batches and fees help them shortlist you.','Subjects, batch timings, fees, demo class button'],
+['salon','Salons',4,4,'People look for photos of your work and a price list before they book.','Photo gallery, price list, booking button'],
+['boutique','Boutiques',3,4,'Clothes sell through pictures. A website keeps your designs in one place, in order.','Design gallery, sizes, WhatsApp order button'],
+['cafe','Cafes',3,3,'A menu and map help, but many people already check food apps and Google Maps.','Menu, photos, map, table request'],
+['kirana','Kirana shops',1,2,'Most customers live nearby and already know you. A free Google listing is enough to begin with.','Start with a free Google Business Profile']];
+const IMG={clinic:"{{ url_for('static',filename='n_clinic.webp') }}",coaching:"{{ url_for('static',filename='n_coaching.webp') }}",salon:"{{ url_for('static',filename='n_salon.webp') }}",boutique:"{{ url_for('static',filename='n_boutique.webp') }}",cafe:"{{ url_for('static',filename='n_cafe.webp') }}",kirana:"{{ url_for('static',filename='n_kirana.webp') }}"};
+$('town').innerHTML=N.map((n,i)=>`<button type="button" id="n-${n[0]}" data-i="${i}" aria-pressed="false"><div class="pic"><img src="${IMG[n[0]]}" alt=""></div><b>${n[1]}</b><span>${n[2]+n[3]} of 10</span></button>`).join('');
+const pick=i=>{const n=N[i];document.querySelectorAll('#town button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+$('why').innerHTML=`<div><h3>${n[1]}: ${n[2]+n[3]} out of 10</h3><p>${n[4]}</p><p><b>What to put on it:</b> ${n[5]}</p></div><div>${[['Customers look online first',n[2]],['A lot to show before they visit',n[3]]].map(s=>`<div class="sc"><div><span>${s[0]}</span><span>${s[1]} of 5</span></div><ol aria-hidden="true">${cubes(s[1],5)}</ol></div>`).join('')}</div>`};
+$('town').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});pick(0);
+$('fb').innerHTML=[...N.map(n=>n[1]),'Something else'].map(t=>`<option>${t}</option>`).join('');
+const D=[
+['Asha Family Clinic','Open today until 8 pm','#1b5fa8','<circle cx="95" cy="50" r="46" fill="#3f86d0"/><path d="M83 22h24v18h18v24h-18v18H83V64H65V40h18z" fill="#fff"/>',[['General check-up','₹300'],['Child doctor','₹400'],['Blood test','₹250']],'Book a visit','Clinic','Timings and fees come first'],
+['Bright Steps Tuition','Classes 6 to 10, small batches','#6a3fa0','<path d="M20 58l64-30 64 30-64 30z" fill="#ffd34d"/><path d="M52 74v24c20 14 44 14 64 0V74L84 89z" fill="#e9b200"/><path d="M140 60v36" stroke="#fff" stroke-width="5"/>',[['Maths','Mon, Wed, Fri'],['Science','Tue, Thu'],['English','Saturday']],'Try a free class','Coaching','Batches are easy to compare'],
+['Meera Hair and Beauty','Walk in or book ahead','#b3264a','<circle cx="100" cy="46" r="44" fill="#d9587a"/><path d="M78 18l34 58M118 18L84 76" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="118" cy="86" r="11" fill="none" stroke="#fff" stroke-width="6"/><circle cx="78" cy="86" r="11" fill="none" stroke="#fff" stroke-width="6"/>',[['Haircut','₹250'],['Facial','₹700'],['Bridal make-up','₹8,000']],'Book my time','Salon','A price list and one clear button']];
+$('demos').innerHTML=D.map(d=>`<li><div class="ph"><div class="top" style="background:${d[2]}"><svg viewBox="0 0 150 120" aria-hidden="true">${d[3]}</svg><strong>${d[0]}</strong><span>${d[1]}</span></div><ul>${d[4].map(r=>`<li><span>${r[0]}</span><b>${r[1]}</b></li>`).join('')}</ul><em style="background:${d[2]}">${d[5]}</em></div><div class="cap"><h3>${d[6]}</h3><p>${d[7]}</p></div></li>`).join('');
+const R=[['PehlaPage',7999,24999,'₹7,999 to ₹24,999',1],['Freelancer, small site',10000,40000,'₹10,000 to ₹40,000'],['Agency, small business site',50000,150000,'₹50,000 to ₹1,50,000']];
+$('rng').innerHTML=R.map(r=>{const l=r[1]/1550,w=(r[2]-r[1])/1550;return`<div class="row"><div>${r[0]}</div><div class="track"><div class="cube bar${r[4]?' us':''}" style="left:${l}%;width:${w}%"></div><span style="left:${l}%">${r[3]}</span></div></div>`}).join('');
+const G=[['Talk','We learn about your business',1,1],['Design','You see how it will look',2,3],['Build','Your pages are made',4,5],['Your changes','You check it, we fix it',6,6],['Go live','Your website opens',7,7]];
+$('gantt').innerHTML='<div class="g hd"><div></div><div class="days">'+[1,2,3,4,5,6,7].map(d=>`<span>Day ${d}</span>`).join('')+'</div></div>'+G.map((g,i)=>`<div class="g"><div>${g[0]}<small>${g[1]}</small></div><div class="days"><div class="cube on${i===4?' bar us':''}" style="${i===4?'position:relative;height:32px;':''}grid-column:${g[2]}/${g[3]+1}" role="img" aria-label="Day ${g[2]}${g[3]>g[2]?' to day '+g[3]:''}"></div></div></div>`).join('');
+$('f').addEventListener('submit',e=>{e.preventDefault();const v=i=>$(i).value.trim(),t=`Hello PehlaPage,\n\nMy name is ${v('fn')}.\nPhone: ${v('fp')}\nBusiness: ${v('fb')}\nPlan: ${v('fl')}\n\n${v('fm')||'I would like a website for my business.'}`;
+const m=$('msg');m.innerHTML='<b>Your email is ready, but not sent yet.</b><pre></pre><div class="acts" style="margin-top:0"><a class="btn">Open in email app</a><button type="button" class="btn alt" id="cp">Copy text</button></div>';m.querySelector('pre').textContent=t;
+m.querySelector('a').href='mailto:{{ email }}?subject='+encodeURIComponent('Website for my business')+'&body='+encodeURIComponent(t);
+$('cp').onclick=()=>navigator.clipboard.writeText(t).then(()=>{$('cp').textContent='Copied'},()=>{$('cp').textContent='Select the text above to copy'})});
+}</script>
+<script type="module">
+// Live 3D shop. The still picture stays if 3D can't load.
+try{
+const T=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js');
+const st=document.getElementById('stage'),r=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true});
+r.setPixelRatio(Math.min(devicePixelRatio,2));r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;
+await Promise.race([document.fonts.load('800 40px "Anek Latin"'),new Promise(q=>setTimeout(q,2500))]);
+const M=(c,q=.45)=>new T.MeshStandardMaterial({color:c,roughness:q}),s=new T.Scene(),W=new T.Group();s.add(W);
+s.add(new T.HemisphereLight(0xffffff,0xe0b84a,2));const l=new T.DirectionalLight(0xffffff,2.5);l.position.set(-5,9,9);l.castShadow=true;l.shadow.mapSize.set(2048,2048);l.shadow.normalBias=.03;l.shadow.radius=5;Object.assign(l.shadow.camera,{left:-7,right:7,top:8,bottom:-7});s.add(l);
+const box=(w,h,d,c,x,y,z,ra=.08,p=W)=>{const q=new T.Shape(),X=w/2-ra,Y=h/2-ra,P=Math.PI;q.moveTo(-X,-h/2);q.lineTo(X,-h/2);q.absarc(X,-Y,ra,-P/2,0);q.lineTo(w/2,Y);q.absarc(X,Y,ra,0,P/2);q.lineTo(-X,h/2);q.absarc(-X,Y,ra,P/2,P);q.lineTo(-w/2,-Y);q.absarc(-X,-Y,ra,P,1.5*P);const b=Math.min(.05,d/3),g=new T.ExtrudeGeometry(q,{depth:d-2*b,bevelSize:b,bevelThickness:b,bevelOffset:-b,bevelSegments:4});g.translate(0,0,-d/2+b);const o=new T.Mesh(g,typeof c==='string'?M(c):c);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o};
+const tex=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'));const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t},F='"Anek Latin",Arial,sans-serif';
+const plane=(w,h,t,x,y,z)=>{const o=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:t,transparent:true,toneMapped:false}));o.position.set(x,y,z);W.add(o);return o};
+box(7,.35,5.6,'#ffffff',0,-.18,.5,.1);box(6.3,.12,1.2,'#e9efe9',0,.06,2.3,.05);
+box(5,4.7,2.8,'#0e7a55',0,2.35,-.3,.1);box(5.3,.3,3.1,'#0b3d2e',0,4.8,-.3,.08);
+box(4.3,2.85,.12,'#f4f8f5',0,1.5,1.12,.06);
+plane(4,2.6,tex(1000,650,c=>{c.fillStyle='#fff';c.fillRect(0,0,1000,650);c.fillStyle='#d41c62';c.fillRect(0,0,1000,290);c.fillStyle='#fff';c.font='800 78px '+F;c.fillText('Your business',55,120);c.font='600 38px '+F;c.fillText('Open today until 9 pm',55,185);c.fillStyle='#ffc21a';c.beginPath();c.arc(850,145,95,0,7);c.fill();c.fillStyle='#fff';c.beginPath();c.moveTo(850,85);for(let i=1;i<10;i++){const a=i*Math.PI/5-Math.PI/2,q=i%2?27:62;c.lineTo(850+q*Math.cos(a),145+q*Math.sin(a))}c.fill();
+['#bfe8d4','#ffe08a','#f8b9cf'].forEach((k,i)=>{c.fillStyle=k;c.fillRect(55+i*305,330,280,180);c.fillStyle='#0b3d2e';c.font='700 36px '+F;c.fillText(['Photos','Prices','Map'][i],75+i*305,492)});
+c.fillStyle='#0e7a55';c.fillRect(55,535,890,80);c.fillStyle='#fff';c.textAlign='center';c.font='700 42px '+F;c.fillText('Call now',500,590)}),0,1.5,1.19);
+const sh=new T.Group();sh.position.set(0,2.92,1.27);W.add(sh);for(let i=0;i<14;i++)box(4.15,.19,.07,i%2?'#cfdcd5':'#e3ece7',0,-.1-i*.2,0,.03,sh);
+box(4.7,.75,.2,'#ffffff',0,4.1,1.2,.2);
+plane(4.4,.6,tex(1100,150,c=>{['#d41c62','#ffc21a','#0e7a55'].forEach((k,i)=>{c.fillStyle=k;c.beginPath();c.arc(50+i*58,75,20,0,7);c.fill()});c.fillStyle='#0b3d2e';c.font='800 84px '+F;c.textBaseline='middle';c.fillText('yourshop.in',250,82)}),0,4.1,1.32);
+for(let i=0;i<9;i++){const a=box(.58,.1,1.35,i%2?'#ffffff':'#e0246a',-2.32+i*.58,3.3,1.75,.04);a.rotation.x=.42}
+for(const x of[-2.75,2.75]){box(.62,.6,.62,'#d41c62',x,.42,1.95,.1);for(const[a,b,c,q]of[[0,1,0,.42],[-.22,.82,.12,.28],[.22,.85,.1,.3]]){const o=new T.Mesh(new T.IcosahedronGeometry(q,3),M('#3fa57f',.7));o.position.set(x+a,b+.05,1.95+c);o.castShadow=o.receiveShadow=true;W.add(o)}}
+const pin=new T.Group(),pa=new T.Mesh(new T.SphereGeometry(.55,40,32),M('#e0246a',.3)),pb=new T.Mesh(new T.ConeGeometry(.47,.95,40),M('#e0246a',.3)),pc=new T.Mesh(new T.SphereGeometry(.25,32,24),M('#ffffff'));pb.rotation.x=Math.PI;pb.position.y=-.66;pc.position.z=.42;pin.add(pa,pb,pc);pin.position.set(1.5,6.35,.2);pin.traverse(o=>o.castShadow=true);W.add(pin);
+const ch=new T.Group();ch.position.set(-1.5,5.95,.4);W.add(ch);box(1.7,1,.35,'#ffffff',0,0,0,.35,ch);const ct=new T.Mesh(new T.ConeGeometry(.24,.5,4),M('#ffffff'));ct.position.set(-.45,-.6,0);ct.rotation.z=Math.PI+.3;ch.add(ct);for(const x of[-.4,0,.4]){const o=new T.Mesh(new T.SphereGeometry(.12,24,16),M('#0e7a55'));o.position.set(x,0,.2);ch.add(o)}
+const c=new T.OrthographicCamera(-4.9,4.9,4.9,-4.9,.1,80);c.position.set(7,8.4,16);c.lookAt(0,2.95,0);
+let ry=0,to=0,op=0,req=0;const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const draw=()=>{sh.scale.y=1-.9*op;W.rotation.y=ry;r.render(s,c)};
+const tick=t=>{req=0;if(!tick.t)tick.t=t;const k=Math.min(1,Math.max(0,(t-tick.t-350)/1500));op=still?1:1-(1-k)**3;ry+=(to-ry)*(still?1:.14);draw();if(k<1&&!still||Math.abs(to-ry)>.001)go()},go=()=>{req||(req=requestAnimationFrame(tick))};
+const size=()=>{const n=Math.min(st.clientWidth,st.clientHeight);r.setSize(st.clientWidth,st.clientHeight,false);const a=st.clientWidth/st.clientHeight;c.left=-4.9*Math.max(1,a);c.right=-c.left;c.top=4.9*Math.max(1,1/a);c.bottom=-c.top;c.updateProjectionMatrix();draw()};
+size();st.append(r.domElement);r.domElement.setAttribute('aria-hidden','true');document.getElementById('poster').style.opacity=0;
+const ro=new ResizeObserver(size);ro.observe(st);go();
+let sx=null,s0;st.addEventListener('pointerdown',e=>{sx=e.clientX;s0=to;st.setPointerCapture(e.pointerId)});st.addEventListener('pointermove',e=>{if(sx!==null){to=Math.max(-1.1,Math.min(.75,s0+(e.clientX-sx)/220));go()}});for(const x of['pointerup','pointercancel'])st.addEventListener(x,()=>sx=null);
+window.shopReady=1;
+}catch(e){document.getElementById('hint').hidden=true}
+</script>
+</body></html>
